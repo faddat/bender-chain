@@ -12,8 +12,8 @@
   "dependencies": {
     "@cosmjs/crypto": "^0.23.2",
     "@cosmjs/encoding": "^0.23.2",
-    "@cosmjs/proto-signing": "^0.24.0-alpha.26",
-    "@cosmjs/stargate": "^0.24.0-alpha.26",
+    "@cosmjs/proto-signing": "^0.39.0",
+    "@cosmjs/stargate": "^0.39.0",
     "@starport/vue": "^0.1.21",
     "@starport/vuex": "^0.1.22",
     "bip39": "^3.0.3",
@@ -27,21 +27,21 @@
     "vuex": "^4.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.13.8",
+    "@babel/core": "^7.29.21",
     "@babel/node": "^7.13.0",
-    "@vue/cli-plugin-babel": "^4.5.11",
-    "@vue/cli-plugin-eslint": "^4.5.11",
-    "@vue/cli-plugin-vuex": "^4.5.11",
-    "@vue/cli-service": "^4.5.11",
+    "@vue/cli-plugin-babel": "^5.0.9",
+    "@vue/cli-plugin-eslint": "^5.0.9",
+    "@vue/cli-plugin-vuex": "^5.0.9",
+    "@vue/cli-service": "^5.0.9",
     "@vue/compiler-sfc": "^3.0.7",
     "@vue/eslint-config-prettier": "^6.0.0",
     "babel-eslint": "^10.1.0",
     "eslint": "^7.21.0",
     "eslint-plugin-prettier": "^3.3.1",
     "eslint-plugin-vue": "^7.7.0",
-    "node-sass": "^5.0.0",
+    "node-sass": "^9.0.0",
     "prettier": "^2.2.1",
-    "protobufjs": "^6.10.2",
-    "sass-loader": "^10.1.1"
+    "protobufjs": "^8.8.1",
+    "sass-loader": "^10.5.2"
   }
 }
